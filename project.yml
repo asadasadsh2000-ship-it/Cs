@@ -1,0 +1,27 @@
+
+name: CounterFlame
+
+options:
+  bundleIdPrefix: com.khalid
+  deploymentTarget:
+    iOS: "15.0"
+
+targets:
+  CounterFlame:
+    type: application
+    platform: iOS
+    sources:
+      - path: CounterFlame
+        includes:
+          - "**/*.swift"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.khalid.counterflame
+        PRODUCT_NAME: CounterFlame
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: CounterFlame
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        CODE_SIGNING_ALLOWED: NO
